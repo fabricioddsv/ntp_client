@@ -6,8 +6,8 @@
 #include "hardware/rtc.h" // Usaremos a função de conversão de data/hora
 
 // --- Centralizar configurações ---
-#define WIFI_SSID           "PRETA_INFOWAY"
-#define WIFI_PASSWORD       "dpsouza1"
+#define WIFI_SSID           "NOME DO SEU WIFI"
+#define WIFI_PASSWORD       "SENHA DO SEU WIFI"
 #define NTP_SERVER          "pool.ntp.br" // Melhor usar o pool brasileiro
 #define NTP_TIMEOUT_MS      5000
 #define NTP_RESYNC_INTERVAL_MS 3600000 // Ressincronizar a cada 1 hora (3600 * 1000)
