@@ -37,7 +37,7 @@ pico_sdk_init()
 
 add_executable(ntp_test 
                 ntp_test.c
-                ntp_client.c
+                inc/ntp_client.c
                 )
  
 
@@ -59,7 +59,8 @@ target_link_libraries(ntp_test
 # Add the standard include files to the build
 target_include_directories(ntp_test PRIVATE
         ${CMAKE_CURRENT_LIST_DIR}
-)
+        ${CMAKE_CURRENT_LIST_DIR}/inc
+        )
 
 # Add any user requested libraries
 target_link_libraries(ntp_test 
